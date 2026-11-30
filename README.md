@@ -61,11 +61,11 @@ Usually I get called when the software that worked fine yesterday starts struggl
 <table>
 <tr><th>Date</th><th>Post</th><th>Source</th></tr>
 <!-- POSTS-IT:START -->
-<tr><td>2026-11-17</td><td><a href="https://devandreacarratta.it/business-time/ai-o-script-automazione-processi/">AI o script? Come scegliere lo strumento giusto per automatizzare</a></td><td>Website</td></tr>
-<tr><td>2026-11-17</td><td><a href="https://devandreacarratta.it/business-time/ai-o-script-automazione-processi/">AI o script? Come scegliere lo strumento giusto per automatizzare</a></td><td>Blog</td></tr>
-<tr><td>2026-11-10</td><td><a href="https://devandreacarratta.it/business-time/manutenzione-software-aggiornamenti-dipendenze/">Manutenzione software: perché rimandare gli aggiornamenti può costarti caro</a></td><td>Website</td></tr>
-<tr><td>2026-11-10</td><td><a href="https://devandreacarratta.it/business-time/manutenzione-software-aggiornamenti-dipendenze/">Manutenzione software: perché rimandare gli aggiornamenti può costarti caro</a></td><td>Blog</td></tr>
-<tr><td>2026-11-03</td><td><a href="https://devandreacarratta.it/technical-stories/come-proteggere-file-privati-nel-cloud/">File privati nel cloud: quando privato non significa davvero privato</a></td><td>Website</td></tr><!-- POSTS-IT:END -->
+<tr><td>2026-11-30</td><td><a href="https://devandreacarratta.it/business-time/problema-ricorrente-software-da-dove-ripartire/">Da dove riparti quando lo stesso problema torna ogni giorno?</a></td><td>Website</td></tr>
+<tr><td>2026-11-30</td><td><a href="https://devandreacarratta.it/business-time/problema-ricorrente-software-da-dove-ripartire/">Da dove riparti quando lo stesso problema torna ogni giorno?</a></td><td>Blog</td></tr>
+<tr><td>2026-11-26</td><td><a href="https://devandreacarratta.it/business-time/costi-cloud-capacita-picco-pochi-minuti/">Paghi il cloud tutto il giorno per un lavoro che dura pochi minuti?</a></td><td>Website</td></tr>
+<tr><td>2026-11-26</td><td><a href="https://devandreacarratta.it/business-time/costi-cloud-capacita-picco-pochi-minuti/">Paghi il cloud tutto il giorno per un lavoro che dura pochi minuti?</a></td><td>Blog</td></tr>
+<tr><td>2026-11-24</td><td><a href="https://devandreacarratta.it/business-time/quanto-costa-mvp-prima-versione-software/">Quanto ti costa scoprire che la tua idea non funziona?</a></td><td>Website</td></tr><!-- POSTS-IT:END -->
 </table>
 
 </details>
