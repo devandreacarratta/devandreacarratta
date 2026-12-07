@@ -61,11 +61,11 @@ Usually I get called when the software that worked fine yesterday starts struggl
 <table>
 <tr><th>Date</th><th>Post</th><th>Source</th></tr>
 <!-- POSTS-IT:START -->
-<tr><td>2026-11-30</td><td><a href="https://devandreacarratta.it/business-time/problema-ricorrente-software-da-dove-ripartire/">Da dove riparti quando lo stesso problema torna ogni giorno?</a></td><td>Website</td></tr>
-<tr><td>2026-11-30</td><td><a href="https://devandreacarratta.it/business-time/problema-ricorrente-software-da-dove-ripartire/">Da dove riparti quando lo stesso problema torna ogni giorno?</a></td><td>Blog</td></tr>
-<tr><td>2026-11-26</td><td><a href="https://devandreacarratta.it/business-time/costi-cloud-capacita-picco-pochi-minuti/">Paghi il cloud tutto il giorno per un lavoro che dura pochi minuti?</a></td><td>Website</td></tr>
-<tr><td>2026-11-26</td><td><a href="https://devandreacarratta.it/business-time/costi-cloud-capacita-picco-pochi-minuti/">Paghi il cloud tutto il giorno per un lavoro che dura pochi minuti?</a></td><td>Blog</td></tr>
-<tr><td>2026-11-24</td><td><a href="https://devandreacarratta.it/business-time/quanto-costa-mvp-prima-versione-software/">Quanto ti costa scoprire che la tua idea non funziona?</a></td><td>Website</td></tr><!-- POSTS-IT:END -->
+<tr><td>2026-12-03</td><td><a href="https://devandreacarratta.it/case-studies/trasferire-foto-tempo-reale-fotocamere-cloud-aws/">Trasferire foto in tempo reale dalla fotocamera alla redazione</a></td><td>Website</td></tr>
+<tr><td>2026-12-03</td><td><a href="https://devandreacarratta.it/case-studies/trasferire-foto-tempo-reale-fotocamere-cloud-aws/">Trasferire foto in tempo reale dalla fotocamera alla redazione</a></td><td>Blog</td></tr>
+<tr><td>2026-12-02</td><td><a href="https://devandreacarratta.it/behind-the-code/claude-code-for-infrastructure-recensione-jordan-roth/">Claude Code for Infrastructure di Jordan Roth: cosa mi porto via dal libro</a></td><td>Website</td></tr>
+<tr><td>2026-12-02</td><td><a href="https://devandreacarratta.it/behind-the-code/claude-code-for-infrastructure-recensione-jordan-roth/">Claude Code for Infrastructure di Jordan Roth: cosa mi porto via dal libro</a></td><td>Blog</td></tr>
+<tr><td>2026-11-30</td><td><a href="https://devandreacarratta.it/business-time/problema-ricorrente-software-da-dove-ripartire/">Da dove riparti quando lo stesso problema torna ogni giorno?</a></td><td>Website</td></tr><!-- POSTS-IT:END -->
 </table>
 
 </details>
