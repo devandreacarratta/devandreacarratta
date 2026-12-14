@@ -47,12 +47,12 @@ Usually I get called when the software that worked fine yesterday starts struggl
 <table>
 <tr><th>Date</th><th>Post</th><th>Source</th></tr>
 <!-- POSTS-EN:START -->
+<tr><td>2026-12-11</td><td><a href="https://devandreacarratta.it/en/coding-zone/docker-why-i-stopped-ignoring-it/">Docker images and containers explained: why I stopped ignoring Docker</a></td><td>Website</td></tr>
+<tr><td>2026-12-11</td><td><a href="https://devandreacarratta.it/en/coding-zone/docker-why-i-stopped-ignoring-it/">Docker images and containers explained: why I stopped ignoring Docker</a></td><td>Blog</td></tr>
 <tr><td>2026-12-04</td><td><a href="https://devandreacarratta.it/en/technical-stories/how-to-protect-private-files-in-the-cloud/">The cloud changes, the problems don&#39;t: when private isn&#39;t really private</a></td><td>Website</td></tr>
 <tr><td>2026-12-04</td><td><a href="https://devandreacarratta.it/en/technical-stories/how-to-protect-private-files-in-the-cloud/">The cloud changes, the problems don&#39;t: when private isn&#39;t really private</a></td><td>Blog</td></tr>
 <tr><td>2026-11-27</td><td><a href="https://devandreacarratta.it/en/coding-zone/aws-ec2-pulumi-csharp-vs-terraform/">Create an AWS EC2 instance with Pulumi C#: a Terraform developer&#39;s guide</a></td><td>Website</td></tr>
-<tr><td>2026-11-27</td><td><a href="https://devandreacarratta.it/en/coding-zone/aws-ec2-pulumi-csharp-vs-terraform/">Create an AWS EC2 instance with Pulumi C#: a Terraform developer&#39;s guide</a></td><td>Blog</td></tr>
-<tr><td>2026-11-20</td><td><a href="https://devandreacarratta.it/en/technical-stories/aws-transfer-family-vs-ftp-cost/">AWS Transfer Family vs FTP: the FTP server was cheap, waiting six days wasn&#39;t</a></td><td>Website</td></tr>
-<tr><td>2026-11-20</td><td><a href="https://devandreacarratta.it/en/technical-stories/aws-transfer-family-vs-ftp-cost/">AWS Transfer Family vs FTP: the FTP server was cheap, waiting six days wasn&#39;t</a></td><td>Blog</td></tr><!-- POSTS-EN:END -->
+<tr><td>2026-11-27</td><td><a href="https://devandreacarratta.it/en/coding-zone/aws-ec2-pulumi-csharp-vs-terraform/">Create an AWS EC2 instance with Pulumi C#: a Terraform developer&#39;s guide</a></td><td>Blog</td></tr><!-- POSTS-EN:END -->
 </table>
 
 <details>
