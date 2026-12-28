@@ -61,11 +61,11 @@ Usually I get called when the software that worked fine yesterday starts struggl
 <table>
 <tr><th>Date</th><th>Post</th></tr>
 <!-- POSTS-IT:START -->
+<tr><td>2026-12-28</td><td><a href="https://devandreacarratta.it/behind-the-code/bilancio-2026-developer-freelance/">Il 2026 mi ha lasciato meno certezze, ma domande migliori</a></td></tr>
 <tr><td>2026-12-18</td><td><a href="https://devandreacarratta.it/technical-stories/proteggere-server-ftp-indirizzi-ip-variabili/">Come proteggere un server FTP accessibile da indirizzi IP variabili</a></td></tr>
 <tr><td>2026-12-15</td><td><a href="https://devandreacarratta.it/business-time/automatizzare-fatturazione-elettronica/">Mi sono fatto un regalo: ecco come ho automatizzato la fatturazione elettronica</a></td></tr>
 <tr><td>2026-12-14</td><td><a href="https://devandreacarratta.it/technical-stories/ftp-ftps-trasferire-fotografie-tecnologia-semplice/">FTP o app dedicata per trasferire foto? Come scegliere la soluzione più semplice</a></td></tr>
-<tr><td>2026-12-03</td><td><a href="https://devandreacarratta.it/case-studies/trasferire-foto-tempo-reale-fotocamere-cloud-aws/">Trasferire foto in tempo reale dalla fotocamera alla redazione</a></td></tr>
-<tr><td>2026-12-02</td><td><a href="https://devandreacarratta.it/behind-the-code/claude-code-for-infrastructure-recensione-jordan-roth/">Claude Code for Infrastructure di Jordan Roth: cosa mi porto via dal libro</a></td></tr><!-- POSTS-IT:END -->
+<tr><td>2026-12-03</td><td><a href="https://devandreacarratta.it/case-studies/trasferire-foto-tempo-reale-fotocamere-cloud-aws/">Trasferire foto in tempo reale dalla fotocamera alla redazione</a></td></tr><!-- POSTS-IT:END -->
 </table>
 
 </details>
