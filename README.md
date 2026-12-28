@@ -47,12 +47,12 @@ Usually I get called when the software that worked fine yesterday starts struggl
 <table>
 <tr><th>Date</th><th>Post</th></tr>
 <!-- POSTS-EN:START -->
+<tr><td>2026-12-25</td><td><a href="https://devandreacarratta.it/en/coding-zone/docker-volumes-bind-mounts-external-paths/">Docker volumes and bind mounts: fixing external paths in a C# app</a></td></tr>
 <tr><td>2026-12-22</td><td><a href="https://devandreacarratta.it/en/business-time/software-works-on-one-computer-only/">The application that only works on one person&#39;s setup: why it happens and how to fix it</a></td></tr>
 <tr><td>2026-12-18</td><td><a href="https://devandreacarratta.it/en/coding-zone/docker-dockerfile-structure/">Dockerfile explained: how to read and write one for a C# app</a></td></tr>
 <tr><td>2026-12-11</td><td><a href="https://devandreacarratta.it/en/coding-zone/docker-why-i-stopped-ignoring-it/">Docker images and containers explained: why I stopped ignoring Docker</a></td></tr>
 <tr><td>2026-12-04</td><td><a href="https://devandreacarratta.it/en/technical-stories/how-to-protect-private-files-in-the-cloud/">The cloud changes, the problems don&#39;t: when private isn&#39;t really private</a></td></tr>
-<tr><td>2026-11-27</td><td><a href="https://devandreacarratta.it/en/coding-zone/aws-ec2-pulumi-csharp-vs-terraform/">Create an AWS EC2 instance with Pulumi C#: a Terraform developer&#39;s guide</a></td></tr>
-<tr><td>2026-11-20</td><td><a href="https://devandreacarratta.it/en/technical-stories/aws-transfer-family-vs-ftp-cost/">AWS Transfer Family vs FTP: the FTP server was cheap, waiting six days wasn&#39;t</a></td></tr><!-- POSTS-EN:END -->
+<tr><td>2026-11-27</td><td><a href="https://devandreacarratta.it/en/coding-zone/aws-ec2-pulumi-csharp-vs-terraform/">Create an AWS EC2 instance with Pulumi C#: a Terraform developer&#39;s guide</a></td></tr><!-- POSTS-EN:END -->
 </table>
 
 <details>
